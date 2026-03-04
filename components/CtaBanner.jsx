@@ -7,8 +7,8 @@ export default function CtaBanner() {
       {/* Background */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1800&q=80&fit=crop&crop=center"
-          alt="African sunset"
+          src="/images/gallery-migration.jpg"
+          alt="Buffalo river crossing at golden sunset"
           fill
           sizes="100vw"
           className="object-cover object-center"

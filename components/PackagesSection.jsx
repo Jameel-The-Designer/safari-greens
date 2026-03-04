@@ -23,7 +23,7 @@ const PACKAGES = [
       "All meals & beverages",
       "Personal hosting throughout",
     ],
-    image: "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80&fit=crop",
+    image: "/images/pkg-signature.jpg",
     featured: true,
   },
   {
@@ -48,7 +48,7 @@ const PACKAGES = [
       "All-inclusive dining",
       "Personal hosting",
     ],
-    image: "https://images.unsplash.com/photo-1548235890-929ebb8b0a5c?w=800&q=80&fit=crop",
+    image: "/images/pkg-safari.jpg",
     featured: false,
   },
   {
@@ -73,7 +73,7 @@ const PACKAGES = [
       "Equipment handling",
       "Personal hosting",
     ],
-    image: "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=800&q=80&fit=crop",
+    image: "/images/pkg-golf.jpg",
     featured: false,
   },
 ];

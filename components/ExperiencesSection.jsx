@@ -8,9 +8,8 @@ const EXPERIENCES = [
     tagline: "The Wild Kingdom",
     description:
       "The Big Five in their untouched kingdom, guided by those who know them best. Dawn game drives through Kruger and Hwange National Parks.",
-    image:
-      "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=600&q=80&fit=crop",
-    alt: "Lion on safari",
+    image: "/images/exp-safari.jpg",
+    alt: "Cheetah and colourful birds at a termite mound at sunset",
   },
   {
     icon: Compass,
@@ -18,9 +17,8 @@ const EXPERIENCES = [
     tagline: "Championship Courses",
     description:
       "Championship courses carved into the African landscape, where every hole is a vista. Play Leopard Creek, Gary Player Country Club, and more.",
-    image:
-      "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=600&q=80&fit=crop",
-    alt: "Golf course in Africa",
+    image: "/images/exp-golf.jpg",
+    alt: "Leopard Creek golf course aerial, Malelane, South Africa",
   },
   {
     icon: Leaf,
@@ -28,9 +26,8 @@ const EXPERIENCES = [
     tagline: "Living History",
     description:
       "Ancient ruins, thundering falls, and the living history of two remarkable nations. Victoria Falls, Table Mountain, Cape Town's iconic landmarks.",
-    image:
-      "https://images.unsplash.com/photo-1539650116574-75c0bba16d6a?w=600&q=80&fit=crop",
-    alt: "Victoria Falls",
+    image: "/images/exp-sights.jpg",
+    alt: "Victoria Falls — The Smoke That Thunders",
   },
   {
     icon: Coffee,
@@ -38,9 +35,8 @@ const EXPERIENCES = [
     tagline: "Nature's Restoration",
     description:
       "Restoration in the heart of nature, where stillness is the greatest indulgence. World-class bush spa experiences and vineyard wellness retreats.",
-    image:
-      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80&fit=crop",
-    alt: "Luxury spa experience",
+    image: "/images/exp-spa.jpg",
+    alt: "Luxury lodge infinity pool with elephants at sunset",
   },
 ];
 

@@ -17,8 +17,8 @@ export default function FounderSection() {
           <div className="relative">
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=700&q=80&fit=crop"
-                alt="African landscape at sunset"
+                src="/images/gallery-tent-view.jpg"
+                alt="View from a luxury safari tent — giraffe and zebra grazing outside"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

@@ -15,8 +15,8 @@ export default function HeroSection() {
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1800&q=85&fit=crop"
-          alt="African savanna at golden hour"
+          src="/images/hero.jpg"
+          alt="Safari at golden hour — jeep, lion and zebras at sunset"
           fill
           priority
           sizes="100vw"

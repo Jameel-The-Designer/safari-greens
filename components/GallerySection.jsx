@@ -1,37 +1,37 @@
 const PHOTOS = [
   {
-    src: "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600&q=80&fit=crop",
-    alt: "Savanna at golden hour",
+    src: "/images/gallery-migration.jpg",
+    alt: "Buffalo river crossing at golden sunset",
     span: "lg:col-span-2 lg:row-span-2",
   },
   {
-    src: "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=500&q=80&fit=crop",
-    alt: "Lion resting in the grass",
+    src: "/images/gallery-lion-cub.jpg",
+    alt: "Lion cub barely visible in the golden grass",
     span: "",
   },
   {
-    src: "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=500&q=80&fit=crop",
-    alt: "Golf course with mountain backdrop",
+    src: "/images/exp-golf.jpg",
+    alt: "Leopard Creek golf course, Malelane",
     span: "",
   },
   {
-    src: "https://images.unsplash.com/photo-1539650116574-75c0bba16d6a?w=500&q=80&fit=crop",
-    alt: "Victoria Falls mist",
+    src: "/images/exp-sights.jpg",
+    alt: "Victoria Falls — The Smoke That Thunders",
     span: "",
   },
   {
-    src: "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=500&q=80&fit=crop",
-    alt: "Cape Town and Table Mountain",
+    src: "/images/gallery-table-mountain.jpg",
+    alt: "Table Mountain from Bloubergstrand, Cape Town",
     span: "",
   },
   {
-    src: "https://images.unsplash.com/photo-1548235890-929ebb8b0a5c?w=500&q=80&fit=crop",
-    alt: "Elephant at watering hole",
+    src: "/images/pkg-safari.jpg",
+    alt: "Elephant herd at the waterhole, Hwange",
     span: "",
   },
   {
-    src: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=500&q=80&fit=crop",
-    alt: "Bush spa and wellness",
+    src: "/images/gallery-stellenbosch.jpg",
+    alt: "Stellenbosch vineyards, Cape Winelands",
     span: "",
   },
 ];
