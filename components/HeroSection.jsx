@@ -53,7 +53,7 @@ export default function HeroSection() {
           <div className="flex flex-wrap gap-4 mb-14">
             <a
               href="#packages"
-              className="group inline-flex items-center gap-3 bg-earth hover:bg-earth-light text-ivory px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-sm"
+              className="group inline-flex items-center gap-3 bg-earth hover:bg-earth-light text-ivory px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-[20px]"
             >
               View Journeys
               <ArrowRight
@@ -63,7 +63,7 @@ export default function HeroSection() {
             </a>
             <a
               href="#book"
-              className="inline-flex items-center gap-2 border border-ivory/50 hover:border-ivory text-ivory px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-sm hover:bg-ivory/10"
+              className="inline-flex items-center gap-2 border border-ivory/50 hover:border-ivory text-ivory px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-[20px] hover:bg-ivory/10"
             >
               Enquire Now
             </a>

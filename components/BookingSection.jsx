@@ -93,7 +93,7 @@ export default function BookingSection() {
           {/* Right — form */}
           <div className="lg:col-span-3">
             {submitted ? (
-              <div className="bg-forest text-ivory p-12 rounded-sm text-center">
+              <div className="bg-forest text-ivory p-12 rounded-[20px] text-center">
                 <CheckCircle size={48} className="text-earth-light mx-auto mb-6" />
                 <h3 className="font-serif text-3xl mb-4">Thank You</h3>
                 <p className="text-ivory/70 leading-relaxed">
@@ -104,7 +104,7 @@ export default function BookingSection() {
             ) : (
               <form
                 onSubmit={submit}
-                className="bg-ivory-dark rounded-sm p-8 lg:p-10 space-y-6"
+                className="bg-ivory-dark rounded-[20px] p-8 lg:p-10 space-y-6"
               >
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <div>
@@ -118,7 +118,7 @@ export default function BookingSection() {
                       value={form.name}
                       onChange={handle}
                       placeholder="John & Jane Smith"
-                      className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
+                      className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
                     />
                   </div>
                   <div>
@@ -132,7 +132,7 @@ export default function BookingSection() {
                       value={form.email}
                       onChange={handle}
                       placeholder="john@example.com"
-                      className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
+                      className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
                     />
                   </div>
                 </div>
@@ -148,7 +148,7 @@ export default function BookingSection() {
                       value={form.phone}
                       onChange={handle}
                       placeholder="+1 (555) 000-0000"
-                      className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
+                      className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
                     />
                   </div>
                   <div>
@@ -161,7 +161,7 @@ export default function BookingSection() {
                       value={form.dates}
                       onChange={handle}
                       placeholder="e.g. Oct / Nov 2026"
-                      className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
+                      className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
                     />
                   </div>
                 </div>
@@ -175,7 +175,7 @@ export default function BookingSection() {
                       name="groupSize"
                       value={form.groupSize}
                       onChange={handle}
-                      className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
+                      className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
                     >
                       <option value="">Select size</option>
                       {["2 (Couple)", "3–4", "5–8", "9–12", "13–16"].map(
@@ -195,7 +195,7 @@ export default function BookingSection() {
                       name="journey"
                       value={form.journey}
                       onChange={handle}
-                      className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
+                      className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors"
                     >
                       <option value="">Select journey</option>
                       {JOURNEY_OPTIONS.map((o) => (
@@ -217,14 +217,14 @@ export default function BookingSection() {
                     onChange={handle}
                     rows={4}
                     placeholder="What matters most to you — safari, golf, both? Any special occasions or requirements?"
-                    className="w-full bg-ivory border border-ivory-dark rounded-sm px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors resize-none"
+                    className="w-full bg-ivory border border-ivory-dark rounded-[20px] px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-earth transition-colors resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full flex items-center justify-center gap-3 bg-forest hover:bg-earth text-ivory py-4 text-sm tracking-widest uppercase font-medium transition-colors duration-300 rounded-sm disabled:opacity-60"
+                  className="w-full flex items-center justify-center gap-3 bg-forest hover:bg-earth text-ivory py-4 text-sm tracking-widest uppercase font-medium transition-colors duration-300 rounded-[20px] disabled:opacity-60"
                 >
                   {loading ? (
                     <span className="animate-pulse">Sending…</span>

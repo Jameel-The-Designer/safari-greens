@@ -7,8 +7,6 @@ const PACKAGES = [
     badgeColor: "bg-earth text-ivory",
     region: "South Africa & Zimbabwe",
     duration: "10 to 14 Days",
-    price: "From $18,500",
-    priceNote: "per person",
     description:
       "Our flagship experience. Safari through Kruger, golf at Leopard Creek, marvel at Victoria Falls, and wine down in the Cape. Meticulously woven into one seamless journey.",
     includes: [
@@ -32,8 +30,6 @@ const PACKAGES = [
     badgeColor: "bg-forest text-ivory",
     region: "South Africa & Zimbabwe",
     duration: "7 to 10 Days",
-    price: "From $12,500",
-    priceNote: "per person",
     description:
       "Deep into the wild. Multiple reserves, expert trackers, luxury bush camps, and the thundering beauty of Victoria Falls — all personally hosted.",
     includes: [
@@ -57,8 +53,6 @@ const PACKAGES = [
     badgeColor: "bg-charcoal text-ivory",
     region: "South Africa",
     duration: "8 to 12 Days",
-    price: "From $15,000",
-    priceNote: "per person",
     description:
       "Africa's finest fairways. Leopard Creek's Crocodile River views, Sun City's Gary Player CC, and hidden gems — paired with safari mornings and Cape evenings.",
     includes: [
@@ -101,7 +95,7 @@ export default function PackagesSection() {
           {PACKAGES.map((pkg) => (
             <div
               key={pkg.name}
-              className={`relative flex flex-col bg-ivory rounded-sm overflow-hidden transition-transform hover:-translate-y-1 duration-300 ${
+              className={`relative flex flex-col bg-ivory rounded-[20px] overflow-hidden transition-transform hover:-translate-y-1 duration-300 ${
                 pkg.featured ? "ring-2 ring-earth" : ""
               }`}
             >
@@ -162,19 +156,11 @@ export default function PackagesSection() {
                   )}
                 </ul>
 
-                {/* Price & CTA */}
+                {/* CTA */}
                 <div className="mt-auto pt-6 border-t border-ivory-dark">
-                  <div className="flex items-end justify-between mb-4">
-                    <div>
-                      <p className="font-serif text-forest text-2xl font-medium">
-                        {pkg.price}
-                      </p>
-                      <p className="text-xs text-charcoal/50">{pkg.priceNote}</p>
-                    </div>
-                  </div>
                   <a
                     href="#book"
-                    className="group w-full flex items-center justify-center gap-2 bg-forest hover:bg-earth text-ivory py-3 text-sm tracking-widest uppercase font-medium transition-colors duration-300 rounded-sm"
+                    className="group w-full flex items-center justify-center gap-2 bg-forest hover:bg-earth text-ivory py-3 text-sm tracking-widest uppercase font-medium transition-colors duration-300 rounded-[20px]"
                   >
                     Enquire About This Journey
                     <ArrowRight
@@ -191,7 +177,7 @@ export default function PackagesSection() {
         {/* Bottom note */}
         <p className="text-center text-ivory/40 text-sm mt-12">
           All journeys include business class flights, private transfers, and
-          full personal hosting. Prices vary by season and group size.
+          full personal hosting. Contact us for a tailored quote.
         </p>
       </div>
     </section>

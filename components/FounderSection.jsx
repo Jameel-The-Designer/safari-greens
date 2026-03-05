@@ -15,7 +15,7 @@ export default function FounderSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Image */}
           <div className="relative">
-            <div className="relative aspect-[4/5] rounded-sm overflow-hidden">
+            <div className="relative aspect-[4/5] rounded-[20px] overflow-hidden">
               <Image
                 src="/images/gallery-tent-view.jpg"
                 alt="View from a luxury safari tent — giraffe and zebra grazing outside"

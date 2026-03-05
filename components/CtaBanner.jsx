@@ -30,7 +30,7 @@ export default function CtaBanner() {
         <div className="flex flex-wrap gap-4 justify-center">
           <a
             href="#book"
-            className="group inline-flex items-center gap-3 bg-earth hover:bg-earth-light text-ivory px-10 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-sm"
+            className="group inline-flex items-center gap-3 bg-earth hover:bg-earth-light text-ivory px-10 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-[20px]"
           >
             Start Your Enquiry
             <ArrowRight
@@ -40,7 +40,7 @@ export default function CtaBanner() {
           </a>
           <a
             href="tel:+15552345678"
-            className="inline-flex items-center gap-2 border border-ivory/50 hover:border-ivory text-ivory px-10 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-sm"
+            className="inline-flex items-center gap-2 border border-ivory/50 hover:border-ivory text-ivory px-10 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 rounded-[20px]"
           >
             Call Us Now
           </a>

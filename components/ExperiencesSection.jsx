@@ -64,7 +64,7 @@ export default function ExperiencesSection() {
           {EXPERIENCES.map(({ icon: Icon, title, tagline, description, image, alt }) => (
             <div
               key={title}
-              className="group relative overflow-hidden rounded-sm bg-ivory-dark"
+              className="group relative overflow-hidden rounded-[20px] bg-ivory-dark"
             >
               {/* Image */}
               <div className="relative h-64 overflow-hidden">

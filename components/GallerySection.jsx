@@ -55,7 +55,7 @@ export default function GallerySection() {
           {PHOTOS.map(({ src, alt, span }, i) => (
             <div
               key={i}
-              className={`relative overflow-hidden rounded-sm group ${span}`}
+              className={`relative overflow-hidden rounded-[20px] group ${span}`}
             >
               <img
                 src={src}
@@ -70,7 +70,7 @@ export default function GallerySection() {
         <div className="text-center mt-10">
           <a
             href="#book"
-            className="inline-flex items-center gap-2 border border-ivory/40 hover:border-ivory text-ivory px-8 py-3 text-sm tracking-widest uppercase transition-colors rounded-sm"
+            className="inline-flex items-center gap-2 border border-ivory/40 hover:border-ivory text-ivory px-8 py-3 text-sm tracking-widest uppercase transition-colors rounded-[20px]"
           >
             Start Planning Your Journey
           </a>
